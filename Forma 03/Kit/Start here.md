@@ -1,15 +1,15 @@
 # Forma 03
 ## A single print with a linked lid
 
-> **Private dry-motion study only.** Keep it empty. No liquid, mouth contact, drinking, medication or dosing. Never replace a child-resistant closure. Use only a clean, empty test neck. Keep away from children. Do not use a bottle in service.
+> **Unprinted prototype. Dry fit and motion only.** Keep it empty. No liquid, mouth contact, drinking, medication or dosing. Never replace any real closure, including a child-resistant cap. Use only a clean, empty test neck. Keep away from children. Do not use a bottle in service.
 
 ![The family](Collection.jpg)
 
-Choose one nominal size and one neck. Each STL is one continuous body, including a flexible web, a captive spring and a valve. No additional seals, fasteners, bottle print or assembly hardware. A **one-time spring preload** is necessary. A new print starts with its inlet open even though its lid is up.
+Choose one nominal size and one neck. Browse the [5 mL](STL/5mL), [10 mL](STL/10mL) or [15 mL](STL/15mL) folder. Each STL is one continuous body, including a flexible web, a captive spring and a valve. No additional seals, fasteners, bottle print or assembly hardware. A **one-time spring preload** is necessary. A new print starts with its inlet open even though its lid is up.
 
 **First experiment** — If your fixture has a 21.4 mm bore, try the 10 mL version first. Start by cutting a copy at Z = 9 mm in the slicer and keeping only the bottom as a disposable dry coupon. Test support removal, valve movement and ring capture there before attempting the entire part. Discard the coupon. It never attaches to the full print.
 
-Open **Motion.html** beside this guide to scrub both directions. The slider in the viewer controls time. Each physical part has one fixed volume.
+Open [Motion.html](Motion.html) in your extracted Kit folder. Choose **Both engaged** and scrub in both directions. The slider in the viewer controls time. Each physical part has one fixed volume.
 
 ## 1   Select a test neck
 
@@ -59,6 +59,10 @@ Use the STL upright in millimetres, at 100%, with the spiral flat at Z = 0 and l
 - On a matching empty fixture, hold the body, press straight on gently and verify that lid release does not unseat the attachment. Keep supporting both parts. Return upright and remove by the body with a straight pull. Never pull on the hinge, lift the fixture by the attachment or rely on friction while inverted.
 - A full inspection of sealing contact requires instrumentation. Stop at these dry tests. Keep the part dry.
 
+### Report a dry result
+
+[Open a GitHub issue](https://github.com/0xbxlxl/forma-03/issues/new) with your STL filename, measured fixture bore, printer, nozzle, material, layer height and support settings. Mention whether the hook released cleanly, all four ledges held the ring and the hub returned before the plug cleared. Mark anything you could not observe as unknown. Include the first problem layer or a close-up if useful. Keep personal information out of public reports.
+
 ## 5   Interpret the study
 
 The intended sequence starts with a latched lid. Its oval plug contacts a spherical follower, moving the orange stem down and opening an inlet with a 1.30 mm gap. During the proposed inversion, liquid would pass around the valve disc and up the same bore that displaced air must traverse in the opposite direction. Upright again, overflow would drain back over the raised central tube. Opening too early could trap excess.
@@ -71,7 +75,7 @@ The plug is displaced 5.6 mm toward the number. The raised oval is 17.2 × 14 mm
 
 **Failure modes.** A failed seat, bowed stem, debris, an unarmed spring or open latch can permit continuing flow or bypass. Tipping, squeeze pressure, an accidental opening, a poor neck fit, print porosity, cracked seams and plug leakage can cause release outside the intended path. A wet valve may stick. The hook has only 0.70 mm of nominal radial capture. It may slip or creep. There is no interlock or child-resistant feature. The 4.8 mm web sees a nominal curvature radius of about 2.59 mm at 106° change, roughly 17% outer-fibre bending strain relative to its printed shape. Layer splitting and spring relaxation are plausible. A moulded PP hinge would need a separate material, tooling, release and fatigue design. The enclosed spider is especially difficult to mould.
 
-No physical print, leak, pressure, sanitation, delivered-volume, compatibility, fatigue or user tests have been performed. Any later liquid evaluation would need separate engineering review and controlled plain-water testing into waste, with all water discarded.
+No physical print, leak, pressure, sanitation, delivered-volume, compatibility, fatigue or user tests have been performed. A visible return to the seat cannot establish that the valve seals. Keep all trials dry.
 
 ## 6   Rebuild and audit
 
@@ -90,4 +94,4 @@ To generate an optional **PrusaSlicer 2.8.1 only** project with the lid enforcer
 
     python3 Source/support_project.py /path/to/prusa-slicer 10 21.4
 
-Private review only. No publication or licence selected.
+Use the [project overview](https://github.com/0xbxlxl/forma-03) to find the film, Blender model and latest files.
