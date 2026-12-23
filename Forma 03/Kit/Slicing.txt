@@ -1,0 +1,29 @@
+Prototype • dry motion only | No medicine, dosing or ingestion
+PrusaSlicer 2.8.1 | generic estimates for comparisons only, not a TPU machine profile
+0.4 mm nozzle, 0.16 layers, 0.20 first, 3 walls, 4 top & bottom, 15% infill, supports off, no brim
+1.75 mm filament | density 1.21 g/cm³
+
+Forma03_10mL_ID21.4.stl  |  total filament used [g] = 29.80 | estimated printing time (normal mode) = 4h 0m 20s
+Forma03_10mL_ID21.stl  |  total filament used [g] = 29.79 | estimated printing time (normal mode) = 4h 0m 28s
+Forma03_10mL_ID22.stl  |  total filament used [g] = 29.83 | estimated printing time (normal mode) = 3h 59m 11s
+Forma03_10mL_ID23.stl  |  total filament used [g] = 29.90 | estimated printing time (normal mode) = 4h 0m 30s
+Forma03_10mL_ID24.stl  |  total filament used [g] = 29.90 | estimated printing time (normal mode) = 3h 58m 0s
+Forma03_10mL_ID25.stl  |  total filament used [g] = 29.83 | estimated printing time (normal mode) = 3h 56m 28s
+Forma03_10mL_ID26.stl  |  total filament used [g] = 29.84 | estimated printing time (normal mode) = 3h 56m 16s
+Forma03_10mL_ID27.stl  |  total filament used [g] = 29.90 | estimated printing time (normal mode) = 3h 57m 3s
+Forma03_15mL_ID21.4.stl  |  total filament used [g] = 35.66 | estimated printing time (normal mode) = 4h 37m 18s
+Forma03_15mL_ID21.stl  |  total filament used [g] = 35.64 | estimated printing time (normal mode) = 4h 36m 34s
+Forma03_15mL_ID22.stl  |  total filament used [g] = 35.67 | estimated printing time (normal mode) = 4h 35m 52s
+Forma03_15mL_ID23.stl  |  total filament used [g] = 35.71 | estimated printing time (normal mode) = 4h 37m 11s
+Forma03_15mL_ID24.stl  |  total filament used [g] = 35.72 | estimated printing time (normal mode) = 4h 35m 14s
+Forma03_15mL_ID25.stl  |  total filament used [g] = 35.64 | estimated printing time (normal mode) = 4h 34m 0s
+Forma03_15mL_ID26.stl  |  total filament used [g] = 35.65 | estimated printing time (normal mode) = 4h 34m 6s
+Forma03_15mL_ID27.stl  |  total filament used [g] = 35.68 | estimated printing time (normal mode) = 4h 34m 27s
+Forma03_5mL_ID21.4.stl  |  total filament used [g] = 24.46 | estimated printing time (normal mode) = 3h 21m 12s
+Forma03_5mL_ID21.stl  |  total filament used [g] = 24.39 | estimated printing time (normal mode) = 3h 20m 53s
+Forma03_5mL_ID22.stl  |  total filament used [g] = 24.49 | estimated printing time (normal mode) = 3h 19m 0s
+Forma03_5mL_ID23.stl  |  total filament used [g] = 24.54 | estimated printing time (normal mode) = 3h 20m 31s
+Forma03_5mL_ID24.stl  |  total filament used [g] = 24.61 | estimated printing time (normal mode) = 3h 18m 58s
+Forma03_5mL_ID25.stl  |  total filament used [g] = 24.45 | estimated printing time (normal mode) = 3h 17m 28s
+Forma03_5mL_ID26.stl  |  total filament used [g] = 24.07 | estimated printing time (normal mode) = 3h 18m 41s
+Forma03_5mL_ID27.stl  |  total filament used [g] = 23.52 | estimated printing time (normal mode) = 3h 12m 11s

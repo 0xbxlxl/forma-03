@@ -1,0 +1,50 @@
+1
+00:00:00,400 --> 00:00:04,350
+Taking liquid medicine often starts
+with a little plastic cup.
+
+2
+00:00:04,750 --> 00:00:07,850
+You pour, watch the line, and
+try to stop in time.
+
+3
+00:00:08,250 --> 00:00:10,480
+What if we rethought that step?
+
+4
+00:00:10,900 --> 00:00:14,550
+With Forma, the idea is to
+fill the measure from the bottle.
+
+5
+00:00:14,930 --> 00:00:18,950
+One piece. Five, ten, or fifteen milliliters.
+
+6
+00:00:19,320 --> 00:00:23,720
+In this design, closing the lid plugs the
+raised oval rim and opens the inlet.
+
+7
+00:00:24,030 --> 00:00:26,350
+Turn the bottle over to fill the chamber.
+
+8
+00:00:26,750 --> 00:00:30,030
+Back upright, give the excess time to drain.
+
+9
+00:00:30,470 --> 00:00:35,630
+Lift the lid. A spring shuts the
+inlet before the plug clears the rim.
+
+10
+00:00:36,000 --> 00:00:38,520
+Close it, and the order reverses.
+
+11
+00:00:38,930 --> 00:00:43,320
+This prototype is for dry motion checks
+only. Never for medicine or drinking.
+

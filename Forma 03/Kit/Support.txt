@@ -1,0 +1,42 @@
+PrusaSlicer 2.8.1 | exploratory reference only | see guide for setup and limits
+
+ Forma03_10mL_ID21.4
+total filament used [g] = 37.24
+estimated printing time (normal mode) = 4h 32m 14s
+body centre [0.    0.002]
+support segments 28725 minimum axis distance below deck 20.463 mm, chamber radius 20.3
+minimum axis distance through pocket height 22.139 mm, body radius 22.3
+minimum Y above deck 14.36 mm
+Z min and max 0.2 96.92
+  Start Z 72.92 support Z within 1 mm of centre 72.84
+  Start Z 91.96 support Z within 1 mm of centre 91.8
+  Start Z 93.56 support Z within 1 mm of centre 92.76
+  Start Z 96.28 support Z within 1 mm of centre 96.12
+
+ Forma03_5mL_ID21.4
+total filament used [g] = 30.67
+estimated printing time (normal mode) = 3h 48m 49s
+body centre [ 0.015 -0.011]
+support segments 26311 minimum axis distance below deck 17.772 mm, chamber radius 17.8
+minimum axis distance through pocket height 19.646 mm, body radius 19.8
+minimum Y above deck 10.32 mm
+Z min and max 0.2 87.16
+  Start Z 65.56 support Z within 1 mm of centre 65.4
+  Start Z 82.2 support Z within 1 mm of centre 82.04
+  Start Z 83.8 support Z within 1 mm of centre 83.0
+  Start Z 85.4 support Z within 1 mm of centre NONE
+  Start Z 86.52 support Z within 1 mm of centre 86.36
+
+ Forma03_15mL_ID21.4
+total filament used [g] = 43.89
+estimated printing time (normal mode) = 5h 11m 36s
+body centre [-0.001  0.002]
+support segments 28384 minimum axis distance below deck 22.999 mm, chamber radius 22.8
+minimum axis distance through pocket height 24.626 mm, body radius 24.8
+minimum Y above deck 18.08 mm
+Z min and max 0.2 105.24
+  Start Z 78.84 support Z within 1 mm of centre 78.76
+  Start Z 100.28 support Z within 1 mm of centre 100.12
+  Start Z 101.88 support Z within 1 mm of centre 101.08
+  Start Z 103.48 support Z within 1 mm of centre NONE
+  Start Z 104.6 support Z within 1 mm of centre 104.44

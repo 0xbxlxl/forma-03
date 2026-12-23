@@ -1,0 +1,6 @@
+5 mL | closed Z max 48.433 | unflexed catch hits by 0.31 deg | remaining inlet gap 1.184 mm | flexed collision area 0.0 mm2
+  aperture front OD tangent to rear of fixed catch (plan) 4.1 mm | leading crown above stop 7.883 mm | open column void above seated valve 0.536 mL
+10 mL | closed Z max 53.358 | unflexed catch hits by 0.26 deg | remaining inlet gap 1.192 mm | flexed collision area 0.0 mm2
+  aperture front OD tangent to rear of fixed catch (plan) 6.6 mm | leading crown above stop 7.883 mm | open column void above seated valve 0.6796 mL
+15 mL | closed Z max 56.886 | unflexed catch hits by 0.22 deg | remaining inlet gap 1.199 mm | flexed collision area 0.0 mm2
+  aperture front OD tangent to rear of fixed catch (plan) 9.1 mm | leading crown above stop 7.883 mm | open column void above seated valve 0.7515 mL

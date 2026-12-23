@@ -1,0 +1,5 @@
+numpy==1.26.4
+scipy==1.15.1
+manifold3d==4.0.0
+trimesh==5.2.6
+networkx==3.6.1
